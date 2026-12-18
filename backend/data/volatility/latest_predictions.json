@@ -1,202 +1,202 @@
 {
   "SPY": {
-    "date": "2026-12-15",
-    "regime": "high",
-    "probability": 0.7346,
+    "date": "2026-12-16",
+    "regime": "low",
+    "probability": 0.3109,
     "top_features": [
       {
         "feature": "atr",
-        "shap_value": 0.7868
-      },
-      {
-        "feature": "vix_level",
-        "shap_value": 0.1225
-      },
-      {
-        "feature": "log_return",
-        "shap_value": 0.1044
-      },
-      {
-        "feature": "realized_vol_20d",
-        "shap_value": -0.0791
+        "shap_value": 0.8343
       },
       {
         "feature": "realized_vol_5d",
-        "shap_value": 0.0634
+        "shap_value": 0.1115
+      },
+      {
+        "feature": "vix_level",
+        "shap_value": 0.109
+      },
+      {
+        "feature": "realized_vol_20d",
+        "shap_value": -0.0866
+      },
+      {
+        "feature": "vix_spy_spread",
+        "shap_value": -0.0527
       }
     ],
     "model": "xgboost",
     "note": null
   },
   "QQQ": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "regime": "low",
-    "probability": 0.3265,
+    "probability": 0.3356,
     "top_features": [
       {
         "feature": "atr",
-        "shap_value": 0.73
+        "shap_value": 0.7826
       },
       {
         "feature": "vix_spy_spread",
-        "shap_value": -0.1504
-      },
-      {
-        "feature": "volume_ratio",
-        "shap_value": -0.1125
+        "shap_value": -0.1329
       },
       {
         "feature": "realized_vol_20d",
-        "shap_value": -0.1091
+        "shap_value": -0.1131
       },
       {
-        "feature": "vix_level",
-        "shap_value": 0.103
+        "feature": "realized_vol_5d",
+        "shap_value": 0.1049
+      },
+      {
+        "feature": "volume_ratio",
+        "shap_value": -0.09
       }
     ],
     "model": "xgboost",
     "note": null
   },
   "IWM": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "regime": "high",
-    "probability": 0.7594,
+    "probability": 0.7236,
     "top_features": [
       {
         "feature": "atr",
-        "shap_value": 0.8707
-      },
-      {
-        "feature": "log_return",
-        "shap_value": 0.1121
-      },
-      {
-        "feature": "vix_level",
-        "shap_value": 0.1068
-      },
-      {
-        "feature": "realized_vol_20d",
-        "shap_value": -0.0847
+        "shap_value": 0.8729
       },
       {
         "feature": "realized_vol_5d",
-        "shap_value": 0.0795
+        "shap_value": 0.11
+      },
+      {
+        "feature": "vix_level",
+        "shap_value": 0.1062
+      },
+      {
+        "feature": "realized_vol_20d",
+        "shap_value": -0.0915
+      },
+      {
+        "feature": "atr_pct",
+        "shap_value": 0.0454
       }
     ],
     "model": "xgboost",
     "note": null
   },
   "DIA": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "regime": "high",
-    "probability": 0.7818,
+    "probability": 0.754,
     "top_features": [
       {
         "feature": "atr",
-        "shap_value": 0.8238
-      },
-      {
-        "feature": "vix_spy_spread",
-        "shap_value": 0.143
-      },
-      {
-        "feature": "vix_level",
-        "shap_value": 0.1078
-      },
-      {
-        "feature": "log_return",
-        "shap_value": 0.1013
+        "shap_value": 0.9256
       },
       {
         "feature": "realized_vol_5d",
-        "shap_value": 0.0668
+        "shap_value": 0.1309
+      },
+      {
+        "feature": "vix_level",
+        "shap_value": 0.1165
+      },
+      {
+        "feature": "volume_ratio",
+        "shap_value": -0.1122
+      },
+      {
+        "feature": "vix_spy_spread",
+        "shap_value": 0.1096
       }
     ],
     "model": "xgboost",
     "note": null
   },
   "XLF": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "regime": "high",
-    "probability": 0.7309,
+    "probability": 0.5994,
     "top_features": [
       {
         "feature": "volume_ratio",
-        "shap_value": 0.5293
+        "shap_value": 0.1624
       },
       {
         "feature": "vix_level",
-        "shap_value": 0.1643
+        "shap_value": 0.1086
       },
       {
-        "feature": "log_return",
-        "shap_value": 0.1548
+        "feature": "realized_vol_5d",
+        "shap_value": 0.0916
+      },
+      {
+        "feature": "atr",
+        "shap_value": -0.0607
       },
       {
         "feature": "vix_spy_spread",
-        "shap_value": 0.0874
-      },
-      {
-        "feature": "atr_pct",
-        "shap_value": 0.0793
+        "shap_value": 0.0556
       }
     ],
     "model": "xgboost",
     "note": null
   },
   "GLD": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "regime": "high",
-    "probability": 0.7018,
+    "probability": 0.6773,
     "top_features": [
       {
         "feature": "atr",
-        "shap_value": 0.7408
+        "shap_value": 0.7173
       },
       {
-        "feature": "realized_vol_5d",
-        "shap_value": 0.1895
+        "feature": "vix_spy_spread",
+        "shap_value": -0.1221
       },
       {
         "feature": "realized_vol_20d",
-        "shap_value": -0.1159
+        "shap_value": -0.1062
       },
       {
-        "feature": "realized_vol_10d",
-        "shap_value": 0.0925
+        "feature": "volume_ratio",
+        "shap_value": -0.0964
       },
       {
-        "feature": "vix_level",
-        "shap_value": 0.0829
+        "feature": "realized_vol_5d",
+        "shap_value": 0.092
       }
     ],
     "model": "xgboost",
     "note": null
   },
   "TLT": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "regime": "low",
-    "probability": 0.5643,
+    "probability": 0.4929,
     "top_features": [
       {
-        "feature": "volume_ratio",
-        "shap_value": -0.1294
-      },
-      {
         "feature": "realized_vol_10d",
-        "shap_value": -0.1258
+        "shap_value": -0.1579
       },
       {
-        "feature": "realized_vol_5d",
-        "shap_value": -0.1037
+        "feature": "log_return",
+        "shap_value": 0.1038
       },
       {
         "feature": "vix_spy_spread",
-        "shap_value": 0.08
+        "shap_value": 0.1027
       },
       {
-        "feature": "atr",
-        "shap_value": -0.0515
+        "feature": "realized_vol_5d",
+        "shap_value": -0.0787
+      },
+      {
+        "feature": "vix_level",
+        "shap_value": 0.0682
       }
     ],
     "model": "xgboost",
