@@ -31,11 +31,11 @@
   "QQQ": {
     "date": "2026-12-21",
     "regime": "low",
-    "probability": 0.3214,
+    "probability": 0.3237,
     "top_features": [
       {
         "feature": "atr",
-        "shap_value": 0.7626
+        "shap_value": 0.7591
       },
       {
         "feature": "vix_spy_spread",
@@ -43,7 +43,7 @@
       },
       {
         "feature": "realized_vol_5d",
-        "shap_value": 0.132
+        "shap_value": 0.1289
       },
       {
         "feature": "realized_vol_20d",
@@ -184,7 +184,7 @@
       },
       {
         "feature": "realized_vol_5d",
-        "shap_value": -0.0956
+        "shap_value": -0.0955
       },
       {
         "feature": "log_return",
