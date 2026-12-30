@@ -6,11 +6,11 @@
     "top_features": [
       {
         "feature": "atr",
-        "shap_value": 0.617
+        "shap_value": 0.6167
       },
       {
         "feature": "realized_vol_5d",
-        "shap_value": -0.2167
+        "shap_value": -0.2163
       },
       {
         "feature": "vix_level",
@@ -22,7 +22,7 @@
       },
       {
         "feature": "volume_ratio",
-        "shap_value": -0.1012
+        "shap_value": -0.1023
       }
     ],
     "model": "xgboost",
@@ -35,19 +35,19 @@
     "top_features": [
       {
         "feature": "atr",
-        "shap_value": 0.7198
+        "shap_value": 0.72
       },
       {
         "feature": "atr_pct",
-        "shap_value": 0.111
+        "shap_value": 0.1111
       },
       {
         "feature": "vix_spy_spread",
-        "shap_value": -0.1083
+        "shap_value": -0.1086
       },
       {
         "feature": "volume_ratio",
-        "shap_value": -0.1
+        "shap_value": -0.1001
       },
       {
         "feature": "realized_vol_10d",
